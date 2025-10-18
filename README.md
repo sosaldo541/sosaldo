@@ -1,0 +1,1 @@
+Saldo rápido, negócio seguro.
